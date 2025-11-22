@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+*.pytest_cache/
+.venv/
+env/
+venv/
+
+# FastAPI / Uvicorn
+*.sqlite3
+addresses.db
+
+# SQLModel / SQLite
+*.db
+*.db-shm
+*.db-wal
+
+
+# Logs
+*.log
+logs/
